@@ -1,0 +1,5 @@
+D:/unity project/2d game/2D-Platformer-Unity-main/.utmp/RelWithDebInfo/ot10734r/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/unity project/2d game/2D-Platformer-Unity-main/.utmp/RelWithDebInfo/ot10734r/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+D:/unity project/2d game/2D-Platformer-Unity-main/.utmp/RelWithDebInfo/ot10734r/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+D:/unity project/2d game/2D-Platformer-Unity-main/.utmp/RelWithDebInfo/ot10734r/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+D:/unity project/2d game/2D-Platformer-Unity-main/.utmp/RelWithDebInfo/ot10734r/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

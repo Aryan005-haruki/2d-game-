@@ -1,0 +1,1 @@
+D:\unity project\2d game\2D-Platformer-Unity-main\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\ot10734r\obj\armeabi-v7a
